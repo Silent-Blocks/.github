@@ -1,6 +1,6 @@
 <!-- Header Logo (Centré et avec une taille contrôlée) -->
 <p align="center">
-  <img src="logo.png" alt="Silent-Blocks Logo" width="300px" height="auto">
+  <img src="logo.jfif" alt="Silent-Blocks Logo" width="300px" height="auto">
 </p>
 
 # Silent-Blocks
